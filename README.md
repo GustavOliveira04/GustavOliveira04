@@ -25,6 +25,7 @@ Olá! Sou **Gustavo Oliveira**, tenho 20 anos e nasci em **Três Lagoas - MS**. 
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### 🗄️ Banco de Dados
 
