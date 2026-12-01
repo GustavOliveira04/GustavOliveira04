@@ -1,7 +1,7 @@
+
 # 😀 Gustavo Oliveira
 
 Olá! Sou **Gustavo Oliveira**, tenho 20 anos e nasci em **Três Lagoas - MS**. Atualmente, sou estudante de **Análise e Desenvolvimento de Sistemas** no **Instituto Federal de Mato Grosso do Sul (IFMS)**, onde venho aprimorando minhas habilidades e explorando novas tecnologias.
-
 
 ## 🚀 Trajetória Técnica e Aprendizados
 
@@ -13,7 +13,7 @@ Olá! Sou **Gustavo Oliveira**, tenho 20 anos e nasci em **Três Lagoas - MS**. 
 
 ## 🧠 Habilidades e Ferramentas
 
-### 🖥️ Linguagens:
+### 🖥️ Linguagens
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -21,13 +21,25 @@ Olá! Sou **Gustavo Oliveira**, tenho 20 anos e nasci em **Três Lagoas - MS**. 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-### 🎨 Design & Protótipos:
+### ⚙️ Backend e Bibliotecas
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### 🗄️ Banco de Dados
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### 🎨 Design & Protótipos
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![UX Design](https://img.shields.io/badge/UX_Design-4A80F6?style=for-the-badge&logo=figma&logoColor=white)
 ![UI Design](https://img.shields.io/badge/UI_Design-3D5A80?style=for-the-badge&logo=figma&logoColor=white)
 
-### 🛠️ Controle de Versão:
+### 🛠️ Controle de Versão
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -37,19 +49,18 @@ Olá! Sou **Gustavo Oliveira**, tenho 20 anos e nasci em **Três Lagoas - MS**. 
 ## 📊 Estatísticas
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=GustavOliveira04&show_icons=true&theme=holi&include_all_commits=true&locale=pt-br" 
+  <img
+    align="left"
+    alt="GitHub Stats"
+    height="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats.vercel.app/api?username=GustavOliveira04&show_icons=true&theme=holi&include_all_commits=true&locale=pt-br"
   />
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavOliveira04&theme=holi&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  <img
+    align="left"
+    alt="Top Languages"
+    height="200"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavOliveira04&theme=holi&layout=compact&custom_title=Tecnologias&langs_count=9"
   />
-
 </p>
